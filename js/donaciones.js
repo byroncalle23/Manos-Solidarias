@@ -76,9 +76,11 @@ function guardarDonacion() {
         errorDonacion("modalidad", "Indica cómo entregarás tu aporte."); correcto = false;
     }
     var estado = document.getElementById("estado-donacion");
-    if (!correcto) { estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
-        mostrarPrimerErrorDonacion(); return; }
-    var donacion = {nombre: nombre, correo: correo, campana: campana, categoria: categoria, cantidad: cantidad * 1, fecha: fecha, detalle: detalle, modalidad: modalidad, entregada: entregada};
+    if (!correcto) {
+        estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
+        mostrarPrimerErrorDonacion(); return;
+    }
+    var donacion = { nombre: nombre, correo: correo, campana: campana, categoria: categoria, cantidad: cantidad * 1, fecha: fecha, detalle: detalle, modalidad: modalidad, entregada: entregada };
     var mensaje;
     if (posicionDonacion === -1) {
         donaciones.push(donacion); mensaje = "Donación registrada.";

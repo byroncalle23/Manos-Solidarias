@@ -53,9 +53,11 @@ function guardarDonante() {
         errorDonante("detalle", "Describe el aporte previsto en 15 a 300 caracteres; no uses solo espacios."); correcto = false;
     }
     var estado = document.getElementById("estado-donante");
-    if (!correcto) { estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
-        mostrarPrimerErrorDonante(); return; }
-    var donante = {nombre: nombre, tipo: tipo, correo: correo, celular: celular, sector: sector, interes: interes, frecuencia: frecuencia, detalle: detalle, contacto: contacto};
+    if (!correcto) {
+        estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
+        mostrarPrimerErrorDonante(); return;
+    }
+    var donante = { nombre: nombre, tipo: tipo, correo: correo, celular: celular, sector: sector, interes: interes, frecuencia: frecuencia, detalle: detalle, contacto: contacto };
     var mensaje;
     if (posicionDonante === -1) {
         donantes.push(donante); mensaje = "Donante registrado correctamente.";

@@ -40,9 +40,11 @@ function guardarPunto() {
     }
     if (!textoPuntoValido(indicaciones, 15, 300)) { errorPunto("indicaciones", "Describe la entrega y el acceso en 15 a 300 caracteres; no uses solo espacios."); correcto = false; }
     var estado = document.getElementById("estado-punto");
-    if (!correcto) { estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
-        mostrarPrimerErrorPunto(); return; }
-    var punto = {nombre: nombre, sector: sector, direccion: direccion, responsable: responsable, correo: correo, celular: celular, articulos: articulos, dias: dias, apertura: apertura, cierre: cierre, indicaciones: indicaciones, acceso: acceso};
+    if (!correcto) {
+        estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
+        mostrarPrimerErrorPunto(); return;
+    }
+    var punto = { nombre: nombre, sector: sector, direccion: direccion, responsable: responsable, correo: correo, celular: celular, articulos: articulos, dias: dias, apertura: apertura, cierre: cierre, indicaciones: indicaciones, acceso: acceso };
     var mensaje;
     if (posicionPunto === -1) { puntos.push(punto); mensaje = "Punto registrado correctamente."; }
     else { puntos[posicionPunto] = punto; mensaje = "Datos del punto actualizados."; }
