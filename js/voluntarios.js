@@ -57,9 +57,11 @@ function guardarVoluntario() {
         errorVoluntario("experiencia", "Describe tu experiencia o disposición en 15 a 300 caracteres; no uses solo espacios."); correcto = false;
     }
     var estado = document.getElementById("estado-voluntario");
-    if (!correcto) { estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
-        mostrarPrimerErrorVoluntario(); return; }
-    var voluntario = {nombre: nombre, correo: correo, celular: celular, sector: sector, tarea: tarea, disponibilidad: disponibilidad, turno: turno, horas: horas * 1, experiencia: experiencia, orientacion: orientacion};
+    if (!correcto) {
+        estado.textContent = "Revisa los campos señalados. No se guardaron cambios.";
+        mostrarPrimerErrorVoluntario(); return;
+    }
+    var voluntario = { nombre: nombre, correo: correo, celular: celular, sector: sector, tarea: tarea, disponibilidad: disponibilidad, turno: turno, horas: horas * 1, experiencia: experiencia, orientacion: orientacion };
     var mensaje;
     if (posicionVoluntario === -1) {
         voluntarios.push(voluntario); mensaje = "Voluntario registrado correctamente.";
