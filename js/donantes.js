@@ -1,3 +1,4 @@
+// Valida los datos de donantes y gestiona sus registros en memoria.
 // Registro independiente en memoria, sin cuentas ni envíos de información.
 var donantes = [];
 var posicionDonante = -1;
