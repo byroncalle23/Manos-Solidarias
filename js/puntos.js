@@ -1,3 +1,4 @@
+// Valida horarios y datos de contacto y gestiona en memoria los puntos de recolección.
 // Gestor de lugares ficticios, independiente del directorio y sin persistencia.
 var puntos = [];
 var posicionPunto = -1;
