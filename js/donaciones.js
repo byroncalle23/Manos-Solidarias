@@ -1,3 +1,4 @@
+// Valida los aportes y gestiona en memoria su registro, edición y eliminación.
 // Datos ficticios del catálogo, en el mismo orden que las opciones del formulario.
 var nombresCampanas = ["Una despensa compartida", "Abrigos para la comunidad", "Juguetes para compartir", "Apoyo a la cocina comunitaria", "Ropa para volver a empezar", "Un espacio para jugar"];
 var categoriasCampanas = ["Alimentos", "Ropa", "Juguetes", "Alimentos", "Ropa", "Juguetes"];
