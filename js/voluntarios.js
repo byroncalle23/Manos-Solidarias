@@ -1,3 +1,4 @@
+// Gestiona en memoria los datos, las tareas y la disponibilidad de voluntarios.
 // Simulación independiente con datos en memoria; no asigna turnos reales.
 var voluntarios = [];
 var posicionVoluntario = -1;
